@@ -1,0 +1,31 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #000;
+	height: 100vh;
+}
+.container{
+	width: 350px;
+	height: 400px;
+
+}
+h1,h2{
+	color: white;
+	font-size: 25px;
+}
+.btns{
+	display: flex;
+	align-items: center;
+
+}
+button{
+	width: 65px;
+	height: 55px;
+	padding: 5px;
+}
